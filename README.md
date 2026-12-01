@@ -37,7 +37,7 @@ and restructuring before analysis.
 - Restructured csv file to rename and organize impressions column
 - Removed duplicate or blank pins, which brought the number of pins down from 91 to 89
 
-Raw account exports containing proprietary URLs or campaign identifiers have been anonymized/excluded in `pinterest_cleaned.csv`. Aggregated sample datasets are provided in `/data/pinterest_daily_cleaned.csv`.
+Raw account exports containing proprietary URLs or campaign identifiers have been anonymized/excluded in `pinterest_daily__cleaned.csv`. 
 
 
 
