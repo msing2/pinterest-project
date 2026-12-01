@@ -1,6 +1,6 @@
 # Pinterest Analytics: Daily Impressions Analysis
   
-The goal of this project is to analyze daily Pinterest impressions over a 3-month period. The data was collected from personal Pinterest account. 
+The goal of this project is to analyze daily Pinterest impressions over a 3-month period. The data was collected from a personal Pinterest account. 
 
 Questions to consider: 
   Which dates had the highest impressions?  
@@ -53,7 +53,8 @@ analyses, leaving 89 observations.
   relationship between time and daily impressions.
 
 ## Project Files
-- `pinterest_analysis.ipynb`: Analysis and Python code
+- `pinterest_cleaning_data.ipynb`: Analysis and Python code
+- `pinterest_modeling (1).ipynb`: Modeling code
 - `data/`: Cleaned dataset, if shareable
 - `visualizations/`: Generated charts
 
