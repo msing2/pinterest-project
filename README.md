@@ -1,4 +1,4 @@
-Project Overview: 
+# Pinterest Analytics: Daily Impressions Analysis
   
 The goal of this project is to analyze daily Pinterest impressions over a 3-month period. The data was collected from personal Pinterest account. 
 
@@ -7,3 +7,58 @@ Questions to consider:
   How do Pinterest impressions change over time?  
   What patterns can we identify in content performance?  
   What recommendations could improve Pinterest engagement?
+
+## Project Overview
+This project analyzes Pinterest Analytics data to
+identify trends and patterns in daily impressions.
+
+Using Python, I cleaned, processed, and analyzed
+daily impression data over a three-month period.
+
+## Objectives
+- Examine daily Pinterest impressions.
+- Compare monthly average performance.
+- Identify the highest and lowest performing days.
+- Analyze daily increases and decreases.
+- Evaluate trends using linear regression.
+
+## Tools & Technologies
+- Python
+- pandas
+- Matplotlib
+- scikit-learn
+- Jupyter Notebook
+
+## Data Cleaning
+The original Pinterest CSV export required cleaning
+and restructuring before analysis.
+
+I prepared 91 daily observations and excluded
+two estimated observations from verified-data
+analyses, leaving 89 observations.
+
+## Analysis
+- Exploratory Data Analysis
+- Descriptive Statistics
+- Monthly Performance Comparisons
+- Linear Regression
+- Daily Change Analysis
+- Data Visualization
+
+## Key Findings
+- Median daily impressions were 168,556.
+- The highest verified daily impressions were 197,853.
+- The lowest verified daily impressions were 138,766.
+- Linear regression showed an extremely weak
+  relationship between time and daily impressions.
+
+## Project Files
+- `pinterest_analysis.ipynb`: Analysis and Python code
+- `data/`: Cleaned dataset, if shareable
+- `visualizations/`: Generated charts
+
+## Conclusion
+This project provided hands-on experience with
+data cleaning, exploratory data analysis,
+statistical analysis, and data visualization
+using Python.
