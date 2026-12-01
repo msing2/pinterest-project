@@ -63,6 +63,19 @@ Raw account exports containing proprietary URLs or campaign identifiers have bee
 - `data/`: Cleaned dataset, if shareable
 - `visualizations/`: Generated charts
 
+## Repository Structure 
+```text
+├── data/
+│   ├── raw/                  # Original Pinterest CSV exports (gitignored)
+│   └── processed/            # Cleaned, anonymized 90-day dataset
+├── notebooks/
+│   ├── 01_cleaning_data.ipynb
+│   ├── 02_eda_trends.ipynb
+├──  figures/              # EDA charts
+├── requirements.txt
+└── README.md
+
+
 ## Conclusion
 This project provided hands-on experience with
 data cleaning, exploratory data analysis,
