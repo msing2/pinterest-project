@@ -33,9 +33,14 @@ daily impression data over a three-month period.
 The original Pinterest CSV export required cleaning
 and restructuring before analysis.
 
-I prepared 91 daily observations and excluded
-two estimated observations from verified-data
-analyses, leaving 89 observations.
+- Standardized date formats, handled missing URL/board fields, and removed duplicate pin entries.
+- Restructured csv file to rename and organize impressions column
+- Removed duplicate or blank pins, which brought the number of pins down from 91 to 89
+
+Raw account exports containing proprietary URLs or campaign identifiers have been anonymized/excluded in `pinterest_cleaned.csv`. Aggregated sample datasets are provided in `/data/pinterest_daily_cleaned.csv`.
+
+
+
 
 ## Analysis
 - Exploratory Data Analysis
